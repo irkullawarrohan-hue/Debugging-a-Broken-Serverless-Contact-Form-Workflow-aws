@@ -56,7 +56,7 @@ data
 - **AWS IAM**: Controls permissions for services to interact with each other
 
 
-## Architectural diagram for the project:
+## Architectural diagram of the project:
 
 <img width="925" height="402" alt="image" src="https://github.com/user-attachments/assets/eabe4523-03d1-4ace-b390-f4d5c02f45d9" />
 
