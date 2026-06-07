@@ -1,7 +1,8 @@
-Overview of Project
+## Debugging a Broken Serverless Contact Form Workflow
 
+## Overview of Project
 
-Scenario:
+## Scenario:
 
 A media company recently reported a critical issue in their production
 environment. Their contact form, previously working fine, has suddenly
@@ -12,7 +13,7 @@ has missed several important client messages, risking customer trust and
 reputation.
 
 
-Solution:
+## Solution:
 
 Taking the role of a Cloud Support Engineer, the broken serverless workflow
 was investigated. Using AWS tools like CloudWatch, IAM, and the AWS Console,
@@ -22,7 +23,7 @@ that form submissions were stored in DynamoDB and email notifications were
 sent via SNS.
 
 
-About Project:
+## About Project:
 
 As a Cloud Support Engineer, the responsibility was to identify and resolve
 issues in production serverless workflows. In this project, a real-world support
@@ -34,7 +35,7 @@ how different AWS services interact and built practical debugging skills in
 cloud-based environments.
 
 
-Steps Performed:
+## Steps Performed:
 
 1. Deployed the Broken CloudFormation Stack
 2. Reproduced the Contact Form Issue
@@ -44,23 +45,23 @@ Steps Performed:
 6. Wrote a Professional Support Response
 
 
-Services Used:
+## Services Used:
 
-- Amazon API Gateway: Exposes the contact form as an HTTP endpoint
-- AWS Lambda: Handles the incoming form submission and processes the
+- **Amazon API Gateway**: Exposes the contact form as an HTTP endpoint
+- **AWS Lambda**: Handles the incoming form submission and processes the
 data
-- Amazon DynamoDB: Stores user-submitted form data
-- Amazon SNS: Sends email notifications to the support team
-- Amazon CloudWatch: Monitors Lambda execution and logs errors
-- AWS IAM: Controls permissions for services to interact with each other
+- **Amazon DynamoDB**: Stores user-submitted form data
+- **Amazon SNS**: Sends email notifications to the support team
+- **Amazon CloudWatch**: Monitors Lambda execution and logs errors
+- **AWS IAM**: Controls permissions for services to interact with each other
 
 
-This is the architectural diagram for the project:
+## Architectural diagram for the project:
 
 <img width="925" height="402" alt="image" src="https://github.com/user-attachments/assets/eabe4523-03d1-4ace-b390-f4d5c02f45d9" />
 
 
-Final Result:
+## Final Result:
 
 A fully functional serverless contact form workflow that demonstrates:
 
@@ -70,6 +71,6 @@ A fully functional serverless contact form workflow that demonstrates:
 - A professional support response documenting root cause and resolution
 
 
-This project gave me hands-on troubleshooting experience across multiple
+**This project gave me hands-on troubleshooting experience across multiple
 AWS service essential for any Cloud Support Engineer working in a production
-support role.
+support role.**
